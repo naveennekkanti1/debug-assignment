@@ -166,11 +166,3 @@ curl http://localhost:8000/history
 5. **Once complete,** the result is returned and also available in `/history`.
 
 ---
-
-## Notes
-
-- The analysis is intentionally creative and may include made-up advice, as per the agent/task design.
-- For production, use a robust database (e.g., PostgreSQL) and secure your API.
-- You can interact with the API using Swagger UI at [http://localhost:8000/docs](http://localhost:8000/docs).
-
----
